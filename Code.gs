@@ -1,7 +1,7 @@
 // EkBaar server. In a Google Sheet: Extensions > Apps Script > paste > Deploy > Web app (Execute as: Me, Access: Anyone)
 const CLIENT_ID='464740738969-a3jevosafqks22mrsc3uohh8bb1uu9dg.apps.googleusercontent.com';
 const ADMIN_USER='muhammadshujja7';
-const ADMIN_PASS='1233211234'; // CHANGE to a strong password before going live
+const ADMIN_PASS='3211234321'; // CHANGE to a strong password before going live
 const FREE=300,COST=70,WEEK=6048e5;
 const db=PropertiesService.getScriptProperties(),cache=CacheService.getScriptCache();
 function doPost(e){
